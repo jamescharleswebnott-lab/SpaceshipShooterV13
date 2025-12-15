@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/ovision/Downloads/13/build",
+  "command": "C:\\mingw64\\bin\\g++.exe -DSFML_STATIC @CMakeFiles/MyGame.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MyGame.dir\\src\\main.cpp.obj -c C:\\Users\\ovision\\Downloads\\13\\src\\main.cpp",
+  "file": "C:/Users/ovision/Downloads/13/src/main.cpp",
+  "output": "CMakeFiles/MyGame.dir/src/main.cpp.obj"
+}
+]

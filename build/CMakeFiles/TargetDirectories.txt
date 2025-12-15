@@ -1,0 +1,3 @@
+C:/Users/ovision/Downloads/13/build/CMakeFiles/MyGame.dir
+C:/Users/ovision/Downloads/13/build/CMakeFiles/edit_cache.dir
+C:/Users/ovision/Downloads/13/build/CMakeFiles/rebuild_cache.dir
